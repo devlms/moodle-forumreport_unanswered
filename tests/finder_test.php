@@ -16,6 +16,7 @@
 
 namespace forumreport_unanswered;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\forumreport_unanswered\finder::class)]
 /**
  * Tests for finding unanswered discussions.
  *

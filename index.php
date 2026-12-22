@@ -70,7 +70,7 @@ if (!$rows) {
     $namefields = \core_user\fields::for_name()->get_sql('', false, '', '', false)->selects;
     $users = $DB->get_records_list('user', 'id', array_unique(array_column($rows, 'userid')), '', 'id, ' . $namefields);
     $table = new html_table();
-    $table->attributes['class'] = 'generaltable forumreport_unanswered';
+    $table->attributes['class'] = 'table generaltable forumreport_unanswered';
     $table->head = [
         get_string('discussion', 'forumreport_unanswered'),
         get_string('startedby', 'forumreport_unanswered'),
